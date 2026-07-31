@@ -1,11 +1,3 @@
-# AgentWire — Design Document
-
-> Feed this file to Claude Code at the start of every session:
-> `claude --context Design-Agentwire.md` or reference inline with `@Design-Agentwire.md`
-> This document is the single source of truth. Claude Code should not make architectural
-> decisions not covered here — it should ask first.
-
----
 
 ## What this project is
 
