@@ -27,6 +27,7 @@ Multi-agent systems are **opaque black boxes**. When your 5-agent pipeline produ
 - Where the breakdown happened
 - How much it cost
 
+
 **Debugging is impossible. Optimization is guesswork.**
 
 ## ✨ The Solution
@@ -449,7 +450,7 @@ agentwire/
 - [ ] Webhook notifications
 - [ ] Team collaboration features
 - [ ] Cloud deployment guides
-
+- [ ] New Multi Agent and LLM supports
 ---
 
 ## 🤝 Contributing
